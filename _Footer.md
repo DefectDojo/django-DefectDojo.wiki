@@ -1,1 +1,0 @@
-<div style="text-align:center"><img alt="Dojo Chop!" src ="https://raw.githubusercontent.com/rackerlabs/django-DefectDojo/master/dojo/static/dojo/img/chop.png" width="75px"/></div>
