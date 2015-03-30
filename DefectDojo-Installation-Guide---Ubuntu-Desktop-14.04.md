@@ -47,6 +47,7 @@ Change into the newly created `django-DefectDojo` directory:
 
 ## Run the `setup.bash` script
 This script will:
+
 1. Install all the operating system packages needed
 
 1. Prompt for database connection information and create the necessary table
