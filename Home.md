@@ -8,6 +8,6 @@ This wiki is the main source of documentation for users of, and contributors to,
 |**For Users** | **For Installers** | **For Developers**|
 |:------------------:|:---------------:|:------------:|
 |[[images/map-8x.png]]  |[[images/compass-8x.png]] | [[images/puzzle-piece-8x.png]] |
-| [[About DefectDojo|About.md]] | [[DefectDojo Install Guide|DefectDojo-Installation-Guide---Ubuntu-Desktop-14.04.md]] | [[DefectDojo Technical Docs|Technical-Guide.md]] |
+| [[About DefectDojo|About]] | [[DefectDojo Install Guide|DefectDojo-Installation-Guide---Ubuntu-Desktop-14.04]] | [[DefectDojo Technical Docs|Technical-Guide]] |
 |Introducing DefectDojo: why we built it, what it does and how to use it | Step-by-step guides to installing DefectDojo | Detailed technical information about DefectDojo |
 

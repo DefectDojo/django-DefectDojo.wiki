@@ -1,13 +1,13 @@
 #What is DefectDojo?
-![[images/bug-2x.png]] **DefectDojo** is an open source testing and defect tracker powered by [Django] (https://www.djangoproject.com/), [Gunicorn](http://gunicorn.org/) and [MySQL](http://www.mysql.com/).
+[[images/bug-2x.png]] **DefectDojo** is an open source testing and defect tracker powered by [Django] (https://www.djangoproject.com/), [Gunicorn](http://gunicorn.org/) and [MySQL](http://www.mysql.com/).
 
 DefectDojo was developed after several years of working within the confines of other Open Source and COTS project tracking software. We needed a defect tracker that worked for us, instead of the other way around.
 
 #What does DefectDojo do?
-![[images/graph-2x.png]] While traceability and metrics are the ultimate end goal, DefectDojo is a bug tracker at its core. Taking advantage of DefectDojo's Product:Engagement model, enables traceability among multiple projects and test cycles, and allows for fine-grained reporting.
+[[images/graph-2x.png]] While traceability and metrics are the ultimate end goal, DefectDojo is a bug tracker at its core. Taking advantage of DefectDojo's Product:Engagement model, enables traceability among multiple projects and test cycles, and allows for fine-grained reporting.
 
 #How does DefectDojo work?
-![[images/key-2x.png]] DefectDojo is based on a model that allows the ultimate flexibility in your test tracking needs. 
+[[images/key-2x.png]] DefectDojo is based on a model that allows the ultimate flexibility in your test tracking needs. 
 
 Working in DefectDojo starts with a *Product Type*.  
 Each *Product Type* can have one of more *Products*.  
