@@ -2,6 +2,8 @@ Welcome to **DefectDojo** - the open source testing and defect tracker powered b
 
 This wiki is the main source of documentation for users of, and contributors to, the DefectDojo project.
 
+**THIS IS A WORK IN PROGRESS** See the [docs](https://github.com/rackerlabs/django-DefectDojo/tree/master/doc) for quick start information. 
+
 #Quick Navigation
 ***
 
