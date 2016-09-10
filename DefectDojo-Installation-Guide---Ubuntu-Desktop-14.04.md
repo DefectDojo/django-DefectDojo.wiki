@@ -7,15 +7,15 @@ We need `git` in order to clone the repository and `mysql-server` for the databa
 Start with `git`
 
 ```bash
-    sudo apt-get install git
+    sudo apt-get install git -y
 ```
 Then install `mysql-server`
 ```bash
-    sudo apt-get install mysql-server
+    sudo apt-get install mysql-server -y
 ```
-Once the `mysql-server` install is complete start the `mysqld` service with 
+Once the `mysql-server` install is complete start the `mysql` service with 
 ```bash
-    sudo service mysqld start
+    sudo service mysql start
 ```
 Then secure the installation by running:
 ```bash
