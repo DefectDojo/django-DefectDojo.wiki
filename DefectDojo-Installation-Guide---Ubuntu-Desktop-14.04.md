@@ -27,7 +27,7 @@ This should be all you need to get DefectDojo installed.  Our `setup.bash` scrip
 
 ## Clone the repository
 ```bash
-    git clone https://github.com/rackerlabs/django-DefectDojo.git
+    git clone https://github.com/OWASP/django-DefectDojo.git
 ```
 You should see something like:
 ```bash
