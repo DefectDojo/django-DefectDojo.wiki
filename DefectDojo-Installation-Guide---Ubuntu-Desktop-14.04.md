@@ -19,7 +19,7 @@ Once the `mysql-server` install is complete start the `mysql` service with
 ```
 Then secure the installation by running:
 ```bash
-    mysql_secure_install
+    mysql_secure_installation
 ```
 During the `mysql_secure_install` you will be asked to provide a password for the `root` user.  Remember this password, you will be asked for it during the DefectDojo install.
 
