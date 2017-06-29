@@ -1,5 +1,5 @@
 ## Clean Install
-This guide shows how to install DefectDojo on a brand new Ubuntu Desktop 14.04 install.
+This guide shows how to install DefectDojo on a brand new Ubuntu Desktop 16.04.2 install.
 
 ## Initial packages
 We need `git` in order to clone the repository and `mysql-server` for the database backend.
@@ -113,6 +113,11 @@ After all the components have been installed, the `syncdb` process will prompt y
 
 Answer `yes` and follow the prompts, this will be the user you will use to login to DefectDojo.
 
+If you are not prompted, create a superuser manually:
+```bash
+    python manage.py createsuperuser
+``` 
+
 Once the installation is complete, you will be greeted with a success message:
 
     ==============================================================================
@@ -149,5 +154,9 @@ Finally, run:
 ```
 This will kick off the Django development server and allow you to navigate the newly created DefectDojo at `http://127.0.0.1:8000`.
 
+To make DefectDojo accessible from a machine other than localhost, you will need to modify 'ALLOWED_HOSTS' in django-dojo/settings.py For example: ALLOWED_HOSTS = ['dojo.foobar.com'] and run
+```bash
+    python manage.py runserver 0.0.0.0:8000
+```
 
 ***
